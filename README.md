@@ -15,22 +15,24 @@ matdis-modul6-9-case28/
 │   ├── 03_TUGAS_RICHARD.md
 │   └── 04_TUGAS_AFZAL.md
 ├── assets/              # Gambar Fishbone 6M Kasus 28 (untuk ditempel di Modul 6)
-├── modul6/              # Logika Proposisi (Task_Kelompok_Modul6.py + laporan.md)
-├── modul7/              # FOL & Struktur Berbobot (Task_Kelompok_Modul7.py + laporan.md)
+├── modul6/              # Logika Proposisi (Task_Kelompok_Modul6.py + laporan_modul6.md)
+├── modul7/              # FOL & Struktur Berbobot (Task_Kelompok_Modul7.py + laporan_modul7.md)
 ├── modul8/              # Hoax 3-Langkah, prolog_kb.pl, app_inferensi_streamlit.py + screenshots/
-└── modul9/              # Analisis Unifikasi (MGU), CNF, & Pembuktian Resolusi (laporan.md)
+└── modul9/              # Analisis Unifikasi (MGU), CNF, & Pembuktian Resolusi (laporan_modul9.md)
 ```
 
 ---
 
-## Pembagian Tugas Lintas Modul (Semua Anggota Berkontribusi di Tiap Modul)
+## Matriks Pembagian Tugas (1 Sub-Task Utuh = 1 Orang, Zero Split)
 
-| Modul | Kemal | Arsel | Richard | Afzal | Koordinator Gabung |
+Tidak ada sub-task yang dipotong tengah ke 2 orang, dan tidak ada modul yang dikerjakan sendirian:
+
+| Modul | Kemal | Arsel | Richard | Afzal | Gabung Modul |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Modul 6** | Task02 (Definisi Isu & Fishbone) | Task03a (Facts 1–5) | Task03a (Facts 6–10) & Task03b (3 Rules) | Task04 (3 Queries & Verifikasi) | **Kemal** |
-| **Modul 7** | Tugas A1 (5 Facts Predikat n-ary) | Tugas A2 (5 Facts Struktur/Fungtor) | Tugas B (3 Rules 2-Variabel & Kode) | Tugas C (3 Analisis HOTS) | **Richard** |
-| **Modul 8** | Tugas A (Hoax Pemilu 3-Langkah) | Tugas B1–2 (`prolog_kb.pl` & FOL) | Tugas B4 (UI Streamlit + 3 SS) | Tugas B3–4 (Analisis 5 Inferensi) | **Arsel** |
-| **Modul 9** | Tugas A1 (Setup & Unifikasi Goal) | Tugas A2 (Unifikasi Body & Facts) | Tugas B1 (Konversi CNF `C1`–`C6`) | Tugas B2 (5 Langkah Resolusi → `□`) | **Afzal** |
+| **Modul 6** *(4 org)* | **Task02** (Definisi Isu & Fishbone) | **Task03a** utuh (10 Facts Proposisional) | **Task03b** utuh (3 Rules + Lesson learnt) | **Task04** utuh (3 Queries & Verifikasi) | **Kemal** |
+| **Modul 7** *(3 org)* | **Tugas A** utuh (5 Facts n-ary + 5 Struktur) | *(fokus M8 & M9)* | **Tugas B** utuh (3 Rules 2-Variabel + Kode) | **Tugas C** utuh (3 Analisis HOTS) | **Richard** |
+| **Modul 8** *(4 org)* | **Tugas A** utuh (Hoax Pemilu 3-Langkah) | **Tugas B1–2** utuh (`prolog_kb.pl` + FOL) | **Tugas B4** utuh (UI Streamlit + 3 SS) | **Tugas B3–4** utuh (Analisis 5 Inferensi) | **Arsel** |
+| **Modul 9** *(2 org)* | *(fokus M6–M8)* | **Tugas A** utuh (Unifikasi 2 Langkah + MGU) | *(fokus M6–M8)* | **Tugas B** utuh (CNF `C1`–`C6` + Resolusi → `□`) | **Afzal** |
 
 ---
 
@@ -50,6 +52,6 @@ matdis-modul6-9-case28/
 ## Alur Kerja Git (Anti-Konflik)
 
 1. Selalu `git pull origin main` sebelum mulai bekerja.
-2. Buat branch per anggota atau per fitur (contoh: `feat/kemal-work`, `feat/arsel-work`, `feat/richard-work`, `feat/afzal-work`).
+2. Buat branch per anggota (contoh: `feat/kemal`, `feat/arsel`, `feat/richard`, `feat/afzal`).
 3. **Jangan commit file `.docx` ke repo** (sudah di-ignore di `.gitignore`). Tulis jawaban dalam `.md` di folder modul masing-masing, lalu setelah final salin ke dokumen `.docx` masing-masing.
 4. Pastikan setiap file `.py` dan `.pl` sudah dijalankan dan bebas error sebelum `git push`.
